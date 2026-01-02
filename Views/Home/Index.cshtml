@@ -3,3 +3,14 @@
 };
 
 <h1>Welcome to the Home Page</h1>
+<div class="box">
+    Environment: @ViewBag.CurrentEnvironment
+</div>
+
+<environment include="Development">
+<button class="button button-blue-back">Button only for Development Environment</button>
+</environment> <!--renderizza this only se environment è 'Development' (ora è 'Beta') -->
+
+<environment exclude="Development">
+    <button class="button button-blue-back">Button only for Except in Development Environment</button>
+</environment>

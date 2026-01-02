@@ -8,8 +8,8 @@
       "launchBrowser": true,
       "applicationUrl": "http://localhost:5125",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Staging"
-      }
+        "ASPNETCORE_ENVIRONMENT": "Beta"
+      }//Staging o Developement anche al posto di Beta
     }
 
     "IIS Express": {
